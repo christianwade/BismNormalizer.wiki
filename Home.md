@@ -25,7 +25,9 @@ Do a Release build from the command-line to set up cross project references (see
 
 NuGet package installation commands (for reference only, shouldn't need to run):
 `Install-Package Microsoft.Office.Interop.Excel`
+
 `Install-Package Newtonsoft.Json`
+
 `Install-Package MSBuild.Extension.Pack`
 
 ### TEST CASES
