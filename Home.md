@@ -11,7 +11,7 @@ Output goes to bin\ReleaseObfusc
 
 ### TO SET UP NEW DEVELOPMENT MACHINE 
 
-Requires VS SDK (comes with VS installer for VS 2015). If necessary, see installing SDK from Solution section [here](https://msdn.microsoft.com/en-us/library/mt683786.aspx).
+Requires VS SDK (comes with VS installer for VS 2015). If necessary, see installing SDK from Solution section [here](https://msdn.microsoft.com/en-us/library/mt683786.aspx#Installing the Visual Studio SDK from a Solution).
 
 May need to temporarily comment out following from BismNormalizer.csproj to load project into VS for 1st time. After 1st successful load, add back.
 
