@@ -3,6 +3,9 @@ Everything in this video applies except obfuscation.
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=r3eGK-dSYuw" target="_blank"><img src="http://img.youtube.com/vi/r3eGK-dSYuw/0.jpg" 
 alt="BISM Normalizer Internals" border="10" /></a>
 
+### COMMAND TO PERFORM A RELEASE BUILD
+
+`msbuild BismNormalizer.csproj /verbosity:m /target:Rebuild /property:Configuration=Release`
 
 ### TO SET UP NEW DEVELOPMENT MACHINE 
 
@@ -14,9 +17,7 @@ May need to temporarily comment out following from BismNormalizer.csproj to load
 
 `Import Project="..\packages\MSBuild.Extension.Pack.1.8.0\build\net40\MSBuild.Extension.Pack.targets"`
 
-Do a Release build from the command-line to set up cross project references.
-
-`msbuild BismNormalizer.csproj /verbosity:m /target:Rebuild /property:Configuration=Release`
+Do a Release build from the command-line to set up cross project references (see above).
 
 To install Microsoft.Office.Interop.Excel, run the following command in the Package Manager Console
 
