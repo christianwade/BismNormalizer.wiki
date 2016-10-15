@@ -11,7 +11,7 @@ Output goes to bin\ReleaseObfusc
 
 ### TO SET UP NEW DEVELOPMENT MACHINE 
 
-Requires VS SDK (comes with VS installer for VS 2015). If necessary, see installing SDK from Solution section [here](https://msdn.microsoft.com/en-us/library/mt683786.aspx#Installing the Visual Studio SDK from a Solution).
+Requires VS SDK (comes with VS installer for VS 2015). If necessary, see _Installing SDK from Solution_ section [here](https://msdn.microsoft.com/en-us/library/mt683786.aspx).
 
 May need to temporarily comment out following from BismNormalizer.csproj to load project into VS for 1st time. After 1st successful load, add back.
 
@@ -22,14 +22,6 @@ Do a Release build from the command-line to set up cross project references (see
 Set BismNormalizer as startup project, and in project properities > Debug tab, set
 * Start External Program: C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe
 * Command Line Arguments: /rootsuffix Exp
-
-NuGet package installation commands (for reference only, shouldn't need to run):
-
-`Install-Package Microsoft.Office.Interop.Excel`
-
-`Install-Package Newtonsoft.Json`
-
-`Install-Package MSBuild.Extension.Pack`
 
 ### TEST CASES
 
