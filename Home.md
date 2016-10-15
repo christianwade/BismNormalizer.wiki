@@ -1,4 +1,4 @@
-Everything in this video applies except obfuscation.
+Everything in this video applies except obfuscation, which has been removed.
 
 <a href="http://www.youtube.com/watch?feature=player_embedded&v=r3eGK-dSYuw" target="_blank"><img src="http://img.youtube.com/vi/r3eGK-dSYuw/0.jpg" 
 alt="BISM Normalizer Internals" border="10" /></a>
