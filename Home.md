@@ -41,7 +41,6 @@ May need to temporarily comment out following to load project for 1st time
     - Test a table with a combination of relationships
         - some that will be valid after update child table, some won't
         - some that will be valid after update parent table, some won't
-
 * Connection different ID
 * Create measure that already exists in target, but in a different table
 * Create KPI that already exists in target, but in a different table
