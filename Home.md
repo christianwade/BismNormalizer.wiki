@@ -9,7 +9,7 @@ Output goes to bin\ReleaseObfusc
 
 `msbuild BismNormalizer.csproj /verbosity:m /target:Rebuild /property:Configuration=Release`
 
-### TO SET UP NEW DEVELOPMENT MACHINE 
+### SET UP NEW DEVELOPMENT MACHINE 
 
 Requires VS SDK (comes with VS installer for VS 2015). See _Installing SDK from Solution_ section [here](https://msdn.microsoft.com/en-us/library/mt683786.aspx) for more info.
 
