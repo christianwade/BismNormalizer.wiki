@@ -13,13 +13,13 @@ Output goes to bin\ReleaseObfusc
 
 Requires VS SDK (comes with VS installer for VS 2015). If necessary, see installing SDK from Solution section [here](https://msdn.microsoft.com/en-us/library/mt683786.aspx).
 
-In project properities > Debug tab, set
-* Start External Program: C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe
-* Command Line Arguments: /rootsuffix Exp
-
 May need to temporarily comment out following from BismNormalizer.csproj to load project into VS for 1st time. After 1st successful load, add back.
 
 `Import Project="..\packages\MSBuild.Extension.Pack.1.8.0\build\net40\MSBuild.Extension.Pack.targets"`
+
+In project properities > Debug tab, set
+* Start External Program: C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe
+* Command Line Arguments: /rootsuffix Exp
 
 Do a Release build from the command-line to set up cross project references (see above).
 
