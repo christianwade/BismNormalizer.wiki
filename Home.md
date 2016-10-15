@@ -25,22 +25,13 @@ Set BismNormalizer as startup project, and in project properities > Debug tab, s
 
 ### TEST CASES
 
-* Relationship with same internal name - by changing table names that were originially in both source and target
-* Different possible routes to an active dimension (via source gives you a different active relationship than via original target) - the one from the target wins.
+* Relationship with same internal name (GUID) by changing table names that were originially in both source and target
+* Different possible paths to an active dimension table (source gives you a different active relationship than existing in target). The one from the target wins.
 * Same table name different connection
-* Rename objects resulting in same name/different ids and vice versa
-    - Change table name in target
-    - Change table name in source
-    - Test a table with a combination of relationships
-        - some that will be valid after update child table, some won't
-        - some that will be valid after update parent table, some won't
-* Connection different ID
-* Create measure that already exists in target, but in a different table
-* Create KPI that already exists in target, but in a different table
-* Blank db with no cube and/or mdx script
-* Relationship to non unique key column
-* Create a relationship between 2 tables where the parent attribute name is the same, but the id is different
-* Reopen the BIM file in middle of comparison - does it invalidate comparison?
-* Checking out bim file that's under source control as part of BISM Norm update to a project
+* Create measure/KPI that already exists in target, but in a different table
+* Import to blank model (stub project)
+* Create relationship to non unique key column
+* Reopen the BIM file in middle of comparison invalidates comparison
+* Automatic checkout of bim file that's under source control
 * Pasted tables
 
