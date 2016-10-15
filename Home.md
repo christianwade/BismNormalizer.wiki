@@ -17,11 +17,11 @@ May need to temporarily comment out following from BismNormalizer.csproj to load
 
 `Import Project="..\packages\MSBuild.Extension.Pack.1.8.0\build\net40\MSBuild.Extension.Pack.targets"`
 
+Do a Release build from the command-line to set up cross project references (see above).
+
 In project properities > Debug tab, set
 * Start External Program: C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe
 * Command Line Arguments: /rootsuffix Exp
-
-Do a Release build from the command-line to set up cross project references (see above).
 
 NuGet package installation commands (for reference only, shouldn't need to run):
 
