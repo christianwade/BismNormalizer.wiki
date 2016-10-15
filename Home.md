@@ -5,6 +5,8 @@ alt="BISM Normalizer Internals" border="10" /></a>
 
 ### COMMAND TO PERFORM A RELEASE BUILD
 
+Output goes to bin\ReleaseObfusc
+
 `msbuild BismNormalizer.csproj /verbosity:m /target:Rebuild /property:Configuration=Release`
 
 ### TO SET UP NEW DEVELOPMENT MACHINE 
