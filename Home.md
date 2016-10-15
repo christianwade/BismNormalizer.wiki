@@ -11,7 +11,7 @@ Output goes to bin\ReleaseObfusc
 
 ### TO SET UP NEW DEVELOPMENT MACHINE 
 
-Requires VS SDK (comes with VS installer from VS 2015). If necessary, see installing SDK from Solution section [Install VS SDK](https://msdn.microsoft.com/en-us/library/mt683786.aspx).
+Requires VS SDK (comes with VS installer from VS 2015). If necessary, see installing SDK from Solution section [here](https://msdn.microsoft.com/en-us/library/mt683786.aspx).
 
 In project properities > Debug tab, set
 * Start External Program: C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe
