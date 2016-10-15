@@ -10,6 +10,10 @@ In project properities > Debug tab, set
 * Start External Program: C:\Program Files (x86)\Microsoft Visual Studio 14.0\Common7\IDE\devenv.exe
 * Command Line Arguments: /rootsuffix Exp
 
+May need to temporarily comment out following from BismNormalizer.csproj to load project into VS for 1st time. After 1st successful load, add back.
+
+`Import Project="..\packages\MSBuild.Extension.Pack.1.8.0\build\net40\MSBuild.Extension.Pack.targets"`
+
 Do a Release build from the command-line to set up cross project references.
 
 `msbuild BismNormalizer.csproj /verbosity:m /target:Rebuild /property:Configuration=Release`
@@ -25,10 +29,6 @@ To install Json.NET, run the following command in the Package Manager Console
 To install MSBuild.Extension.Pack, run the following command in the Package Manager Console
 
 `Install-Package MSBuild.Extension.Pack`
-
-May need to temporarily comment out following to load project for 1st time
-
-`Import Project="..\packages\MSBuild.Extension.Pack.1.8.0\build\net40\MSBuild.Extension.Pack.targets"`
 
 ### TEST CASES
 
