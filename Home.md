@@ -23,16 +23,9 @@ May need to temporarily comment out following from BismNormalizer.csproj to load
 
 Do a Release build from the command-line to set up cross project references (see above).
 
-To install Microsoft.Office.Interop.Excel, run the following command in the Package Manager Console
-
+NuGet package installation commands (for reference only, shouldn't need to run):
 `Install-Package Microsoft.Office.Interop.Excel`
-
-To install Json.NET, run the following command in the Package Manager Console
-
 `Install-Package Newtonsoft.Json`
-
-To install MSBuild.Extension.Pack, run the following command in the Package Manager Console
-
 `Install-Package MSBuild.Extension.Pack`
 
 ### TEST CASES
