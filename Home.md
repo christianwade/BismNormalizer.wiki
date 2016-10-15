@@ -47,7 +47,7 @@ May need to temporarily comment out following to load project for 1st time
 * Blank db with no cube and/or mdx script
 * Relationship to non unique key column
 * Create a relationship between 2 tables where the parent attribute name is the same, but the id is different
-* Reopen the BIM file in middle of comparison - does it invalidate comparison?  Do it multiple times!
+* Reopen the BIM file in middle of comparison - does it invalidate comparison?
 * Checking out bim file that's under source control as part of BISM Norm update to a project
 * Pasted tables
 
